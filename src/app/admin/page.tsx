@@ -1,0 +1,1 @@
+export default function AdminPage(){return <main className="container"><div className="card"><h1 style={{fontSize:26,fontWeight:800}}>Dashboard Admin</h1><p className="muted">Kelola data madrasah dan penugasan guru CBT MTs Sindangwangi.</p><a href="/admin/penugasan-guru">Buka Penugasan Guru →</a></div></main>}

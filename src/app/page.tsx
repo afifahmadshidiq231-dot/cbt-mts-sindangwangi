@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Home(){return <main className="container"><section className="card" style={{marginTop:70,textAlign:"center"}}><h1 style={{fontSize:32,fontWeight:800}}>CBT MTs Sindangwangi</h1><p className="muted">Computer Based Test — Madrasah Tsanawiyah Sindangwangi</p><p>Platform ujian online untuk Admin, Guru, dan Siswa.</p><Link className="btn" href="/login">Masuk ke Aplikasi</Link></section></main>}
